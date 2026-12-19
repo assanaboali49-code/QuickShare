@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">كويك شير</string>
+    <string name="app_subtitle">نقل ملفات سريع بدون إنترنت</string>
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_peers">الأجهزة</string>
+    <string name="tab_history">السجل</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="notification_channel_name">نقل الملفات</string>
+    <string name="notification_channel_desc">عرض حالة إرسال واستقبال الملفات في الخلفية</string>
+</resources>
